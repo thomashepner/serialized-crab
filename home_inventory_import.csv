@@ -1,0 +1,72 @@
+name,category,condition,retail_price,resale_price,decision,notes
+Gaggia Classic Evo Pro,Appliances,,449.00,0,sell,P2 | Step-down transformer
+Opus Conical Burr Grinder,Appliances,,182.74,0,sell,P2 | Step-down transformer
+Air conditioner,Appliances,,365.00,0,sell,P0
+Kitchen Aid,Appliances,,20.00,0,sell,P2 | Step-down transformer
+Breville Smart Oven,Appliances,,187.46,0,sell,P0 | Step-down transformer
+Rambo,Appliances,,199.99,0,ship,P1 | Plug adapter | Also: Sell
+Framed pictures,Decor,,,0,ship,P2
+Plant pots,Decor,,,0,ship,P2 | Also: Sell
+Living room foot lamp,Decor,,69.99,0,ship,P1 | Plug adapter | Also: Sell
+Notre Dame Lego,Decor,,299.99,0,ship,P2
+PS5,Electronics,,559.00,0,ship,P1 | Plug adapter | Also: Sell
+Homepod,Electronics,,299.00,0,ship,P1 | Plug adapter
+"VIZIO - 50"" Class M-Series Quantum Series LED 4K UHD SmartCast TV",Electronics,,439.99,0,sell,P0
+Kanto YU2 speakers,Electronics,,199.99,0,ship,P1 | Plug adapter
+Scarlett Solo,Electronics,,119.99,0,ship,P0
+Nintendo Switch,Electronics,,,0,sell,P2
+LG monitor,Electronics,,,0,sell,P0
+Dell monitor,Electronics,,649.99,0,sell,P0
+Philips Hue Gradient Signe,"Electronics, Decor",,271.27,0,ship,P1 | 24V DC power supply | Also: Sell
+Couch,Furniture,,479.99,0,sell,P0
+Coffee table,Furniture,,49.99,0,sell,P0
+Helix mattress,Furniture,,899.99,0,sell,P0
+Dining set,Furniture,,499.99,0,ship,P0 | Also: Sell
+Books,Other,,,0,ship,P1
+Board games,Other,,,0,ship,P1
+TV console,Furniture,,,0,sell,P1
+TV mount,Other,,39.99,0,ship,P2
+Book shelf,Furniture,,,0,donate,P2
+Lego Notre Dame Cathedral,Decor,,229.99,0,ship,P2
+Blankets,Decor,,,0,ship,P2
+Throw pillows,Decor,,,0,donate,P2
+Hogwarts puzzle,Decor,,,0,donate,P2
+Tupperware,Kitchen,,,0,donate,P2
+Electric kettle,Appliances,,,0,toss,P2 | Step-down transformer
+Blender,Appliances,,,0,sell,P1 | Step-down transformer | Also: Donate
+"Dinnerware (plates, bowls, etc.)",Kitchen,,34.99,0,donate,P2
+Glasses,Kitchen,,4.74,0,donate,P2
+Cooler,Other,,249.99,0,ship,P2
+Picnic blanket,Other,,199.99,0,ship,P2
+Side table,Furniture,,,0,donate,P2 | Also: Toss
+Comforter,Other,,59.99,0,sell,P2 | Also: Donate
+Silverware,Kitchen,,,0,donate,P2
+Bed,Furniture,,99.00,0,donate,P2 | Also: Toss
+Pink sofa,Furniture,,,0,toss,P1
+Air mattress,"Furniture, Appliances",,129.95,0,sell,P1 | Also: Donate
+Air mattress bedding,Other,,49.99,0,donate,P1
+Herman Miller Sayl,Furniture,,605.00,0,ship,P1 | Also: Sell
+Office chair,Furniture,,,0,donate,P2 | Also: Toss
+Coleman camping chair,Other,,34.99,0,donate,P1
+Kijaro camping chair,Other,,59.71,0,sell,P1 | Also: Donate
+Framed mirror,Decor,,,0,donate,P1
+Body mirror,Decor,,,0,donate,P1 | Also: Toss
+Shoe rack (small),Furniture,,26.99,0,donate,P1 | Also: Toss
+Shoe rack (big),Furniture,,,0,donate,P1 | Also: Toss
+Shoe rack (over-the-door),Other,,,0,ship,P2 | Also: Donate
+Autonomous sit-stand desk legs,Furniture,,419.00,0,sell,P1
+Saljan countertop,Furniture,,59.00,0,sell,P2 | Also: Donate
+Desk (small),Furniture,,,0,donate,P1
+Laundry hamper,Other,,27.79,0,donate,P2 | Also: Toss
+Office footlamp,Appliances,,10.99,0,donate,P2 | Also: Toss
+Bedroom footlamp,Appliances,,41.64,0,donate,P2 | Also: Toss
+Philips Hue lightbulbs,Electronics,,,0,ship,P2
+Plastic drawers,Furniture,,,0,toss,P2 | Also: Donate
+Clothes hangers,Other,,,0,toss,P2
+Paddleboard,Other,,,0,donate,P1
+Floaties,Other,,,0,donate,P1
+Mugs,Kitchen,,,0,ship,P1
+Bike,Other,,,0,ship,P0 | Also: Sell
+Tempurpedic pillow,Other,,109.00,0,ship,P1
+Tempurpedic pillow,Other,,95.19,0,sell,P0
+KAMUI sleeping pad,Other,,42.00,0,sell,P0
